@@ -44,7 +44,7 @@ export default function App() {
                 {/* Collections */}
                 <section id='collections'>
                     <TrustedCompanies />
-                    <Testimonials />
+                    
                 </section>
 
                 <section id='contact'>
