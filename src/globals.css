@@ -1,0 +1,5 @@
+html {
+    scroll-behavior: smooth;
+    /* Prevents the fixed navbar from covering section titles */
+    scroll-padding-top: 100px; 
+}
