@@ -12,7 +12,7 @@ export default function Navbar() {
         { name: 'Portfolio', href: '#gallery' },
         { name: 'About', href: '#collections' },
         { name: 'Contact', href: '#contact' },
-        { name: 'Trade Program', href: '#trade' },
+        { name: 'Design Consultation', href: '#trade' },
         { name: 'FAQ', href: '#faq' }
         
     ];

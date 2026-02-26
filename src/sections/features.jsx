@@ -71,6 +71,21 @@ export default function Features() {
                     description: "Heavy-duty tracks for effortless movement",
                     image: "/assets/products/rails-tracks.jpg",
                 },
+                {
+                    name: "Roller Blind component",
+                    description: "Heavy-duty tracks for effortless movement",
+                    image: "/assets/products/component.jpg",
+                },
+                {
+                    name: "Roll of ball chain",
+                    description: "Heavy-duty tracks for effortless movement",
+                    image: "/assets/products/rolle.jpg",
+                },
+                {
+                    name: "Roller Blind",
+                    description: "Heavy-duty tracks for effortless movement",
+                    image: "/assets/products/shatter.jpg",
+                },
             ],
         },
     ];
@@ -78,9 +93,9 @@ export default function Features() {
     return (
         <section className="py-20 px-4 md:px-8">
             <SectionTitle
-                title="Our Products"
-                description="Explore our premium collection of curtains, shutters & accessories — crafted for elegance and functionality."
-            />
+    title="Our Products"
+    description="Premium curtains, shutters & accessories for homes, offices, cafés, hotels, and restaurants — crafted for elegance and functionality."
+/>
 
             <div className="max-w-7xl mx-auto mt-16 space-y-20">
                 {productsData.map((category, categoryIndex) => (
